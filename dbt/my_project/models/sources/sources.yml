@@ -1,0 +1,25 @@
+version: 2
+
+sources:
+  - name: dev
+    database: db
+    tables:
+      - name: raw_weather_data
+        description: "Table containing weather data fetched from the API"
+        columns:
+          - name: id
+            description: "Primary key for the weather data record"
+          - name: city
+            description: "City for which the weather data was fetched"
+          - name: temperature
+            description: "Temperature in Celsius"
+          - name: weather_description
+            description: "Description of the weather conditions"
+          - name: wind_speed
+            description: "Wind speed in km/h"
+          - name: time
+            description: "Current time at my location"
+          - name: inserted_at
+            description: "Timestamp when the record was inserted into the database"
+          - name: utc_offset
+            description: "UTC offset for the location"
